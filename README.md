@@ -4,7 +4,7 @@
 
 ### Electronics & AI Student 🎓 | Flutter & Embedded Systems Developer 🚀
 
-[![GitHub followers](https://img.shields.io/github/followers/programmer-khaled?label=Follow&style=social)](https://github.com/programmer-khaled)
+[![GitHub followers](https://img.shields.io/github/followers/khaled-chihani?label=Follow&style=social)](https://github.com/khaled-chihani)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaledpro2307@gmail.com)
 
 </div>
@@ -48,8 +48,8 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=programmer-khaled&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=programmer-khaled&layout=compact&langs_count=6&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=khaled-chihani&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khaled-chihani&layout=compact&langs_count=6&theme=tokyonight"/>
 
 </div>
 
@@ -59,6 +59,6 @@
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=programmer-khaled&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=khaled-chihani&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
